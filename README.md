@@ -1,7 +1,5 @@
 
-# DearLittle.me Inspired Website
 
-A dark-themed React website template inspired by [dearlittle.me](https://dearlittle.me/), built with Vite.
 
 ## Features
 - Fading dark background
